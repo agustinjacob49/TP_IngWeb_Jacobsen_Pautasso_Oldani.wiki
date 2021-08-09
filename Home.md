@@ -1,1 +1,1 @@
-Welcome to the TP_IngWeb_Jacobsen_Pautasso_Oldani wiki!
+Bienvenido a la wiki. En el panel de paginas se encuentran las entregas.
