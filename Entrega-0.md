@@ -13,10 +13,10 @@ La propuesta inicial se basa en que un usuario pueda crear o colaborar en un eve
 * Titulo del evento y descripción del mismo.
 * Compartir en redes sociales.
 
-### 3. Evaluación de TPs de 2020
+### Evaluación de TPs de 2020
 ToDo
 
-### 4. Ranking
+### Ranking
 ToDo
 
 
