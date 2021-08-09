@@ -31,7 +31,7 @@ La propuesta inicial se basa en que un usuario pueda crear o colaborar en un eve
 * No se utiliza la api async/await.
 * Hay gran cantidad de files vacios. 
 
-## 2. **MyLittlePixel**
+## 2. **Jaguarun**
 
 ### Aspecto positivos 👍🏻
 * Utilizaron Docker. Esta muy bueno que hayan implementado esta tecnologia por las ventajas que nos da a la hora de escalar rapidamente en instancias nuestro sitio.
