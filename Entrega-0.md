@@ -26,8 +26,7 @@ La propuesta inicial se basa en que un usuario pueda crear o colaborar en un eve
 * La request AJAX que trae el lienzo demora demasiado (7.5s).
 * El modelado no parece correcto. Se utilizo un Array para el color pudiendo utilizar simplemente un string con el codigo hexadecimal del color.
 * No parecen haberse usado PRs, todos los commits estan en el branch master.
-* La sintaxis usada en JS es bastante antigua. No hay presencia de arrow functions, se utilizan var, no se utilizan features de ES6, etc.
-* No se utiliza la api async/await.
+* La sintaxis usada en JS es bastante antigua.
 * Hay gran cantidad de files vacios. 
 
 ## 2. **Jaguarun**
