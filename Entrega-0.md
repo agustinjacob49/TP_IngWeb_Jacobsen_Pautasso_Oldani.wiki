@@ -43,6 +43,30 @@ La propuesta inicial se basa en que un usuario pueda crear o colaborar en un eve
 * No parecen haberse usado PRs, todos los commits estan en el branch master.
 * Hay gran cantidad de files vacios. 
 
+## 3. **Leelo**
+
+### Aspectos positivos 👍🏻
+Interfaz grafica moderna.
+Diseño de registro y login robusto.
+Implementado en tecnologias modernas.
+Sitio responsivo
+### Negativo 👎🏻 
+Imposibilidad de registro de usuario.
+Imposibilidad de accion en la pagina ante la falta de usuario.
+
+## 4. **El encuentro**
+
+### Aspectos positivos 👍🏻
+Diseño simple e intuitivo.
+Sitio responsivo.
+Respuesta de paginas rapida.
+Consistencia en la paleta de colores.
+
+### Negativo 👎🏻 
+Interfaz grafica de diseño precario.
+Dificultad en el reconocimiento de errores a la hora del registro de usuario.
+Falta de estandarizacion de ingredientes y sus cantidades (entorpece el filtrado de recetas).
+
 ## 5. **webChat!**
 
 ### Aspecto positivos 👍🏻
@@ -67,7 +91,6 @@ La propuesta inicial se basa en que un usuario pueda crear o colaborar en un eve
 * Error para crear un usuario. 
 * No pude ingresar a mi perfil.
 * Podría tener mas funcionalidades, pero debe ser porque no tuve permisos de usuario loggeado.
-
 
 ### Ranking
 
