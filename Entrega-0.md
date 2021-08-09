@@ -94,7 +94,25 @@ La propuesta inicial se basa en que un usuario pueda crear o colaborar en un eve
 * No pude ingresar a mi perfil.
 * Podría tener mas funcionalidades, pero debe ser porque no tuve permisos de usuario loggeado.
 
+## 7. Comunidades educativas****
+
+### Aspecto positivos 👍🏻
+* La idea es interesante
+
+### Negativo 👎🏻 
+* Error para crear un usuario. 
+* El estilo visual es pobre.
+
 ### Ranking
+
+1. Vivis en carpa
+2. Jaguarun
+3. Leelo
+4. El encuentro
+5. webChat
+6. MyLittlePixel
+7. Comunidades educativas
+
 
 
 
