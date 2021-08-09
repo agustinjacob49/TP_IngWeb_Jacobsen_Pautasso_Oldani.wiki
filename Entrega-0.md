@@ -46,26 +46,26 @@ La propuesta inicial se basa en que un usuario pueda crear o colaborar en un eve
 ## 3. **Leelo**
 
 ### Aspectos positivos 👍🏻
-Interfaz grafica moderna.
-Diseño de registro y login robusto.
-Implementado en tecnologias modernas.
-Sitio responsivo
+*Interfaz grafica moderna.
+*Diseño de registro y login robusto.
+*Implementado en tecnologias modernas.
+*Sitio responsivo.
 ### Negativo 👎🏻 
-Imposibilidad de registro de usuario.
-Imposibilidad de accion en la pagina ante la falta de usuario.
+*Imposibilidad de registro de usuario.
+*Imposibilidad de accion en la pagina ante la falta de usuario.
 
 ## 4. **El encuentro**
 
 ### Aspectos positivos 👍🏻
-Diseño simple e intuitivo.
-Sitio responsivo.
-Respuesta de paginas rapida.
-Consistencia en la paleta de colores.
+*Diseño simple e intuitivo.
+*Sitio responsivo.
+*Respuesta de paginas rapida.
+*Consistencia en la paleta de colores.
 
 ### Negativo 👎🏻 
-Interfaz grafica de diseño precario.
-Dificultad en el reconocimiento de errores a la hora del registro de usuario.
-Falta de estandarizacion de ingredientes y sus cantidades (entorpece el filtrado de recetas).
+*Interfaz grafica de diseño precario.
+*Dificultad en el reconocimiento de errores a la hora del registro de usuario.
+*Falta de estandarizacion de ingredientes y sus cantidades (entorpece el filtrado de recetas).
 
 ## 5. **webChat!**
 
