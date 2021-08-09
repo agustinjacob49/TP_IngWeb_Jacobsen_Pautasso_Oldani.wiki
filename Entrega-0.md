@@ -52,14 +52,15 @@ La propuesta inicial se basa en que un usuario pueda crear o colaborar en un eve
 ### Negativo 👎🏻 
 * Error para crear un usuario. 
 * No pude ingresar a mi perfil.
-* Mala implementación para que la pagina sea responsiva.
+* Mala implementación para que la pagina sea responsiva. 
+* El lenguaje de la página está innecesariamente en inglés.
 
 ## 6. **Vivis en carpa**
 
 ### Aspecto positivos 👍🏻
-* Muy buena intefaz gráfica.
+* Muy buena interfaz gráfica.
 * Buena interfaz gráfica e intuitiva.
-* No hace falta estar loggeado para ingresar y buscar.
+* No hace falta estar loggeado para ingresar al sitio y buscar.
 * Lo responsivo esta medianamente bien implementado.
 
 ### Negativo 👎🏻 
