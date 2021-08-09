@@ -21,10 +21,10 @@ La propuesta inicial se basa en que un usuario pueda crear o colaborar en un eve
 * El estilo de la pagina esta muy interesante.
 
 ### Negativo 👎🏻 
+* No funciona el registro ni login por lo que no podemos jugar.
 * Esta desordenado el repo, no parece tener implementado algun patron de arquitectura de software conocido. Esto hace que un 3ro no pueda colaborar facilmente con el repo por no comprender como esta organizado.
 * El diseño no es responsive. Solo soporta modo desktop.
-* La request AJAX que trae el lienzo demora demasiado (7.5s).
-* El modelado no parece correcto. Se utilizo un Array para el color pudiendo utilizar simplemente un string con el codigo hexadecimal del color.
+* La request que trae el lienzo demora demasiado (7.5s).
 * No parecen haberse usado PRs, todos los commits estan en el branch master.
 * La sintaxis usada en JS es bastante antigua.
 * Hay gran cantidad de files vacios. 
