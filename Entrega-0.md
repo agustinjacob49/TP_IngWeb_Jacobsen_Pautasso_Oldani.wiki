@@ -4,8 +4,8 @@
 * Jacobsen Agustin
 
 ## 2. Idea
-Con nuestro grupo vamos a llevar adelante la idea de una pagina web para la organización de eventos sociales, salidas de amigos, etc.
-La propuesta inicial se basa en que un usuario pueda crear o colaborar en un evento, pudiendo intervenir en los siguientes aspectos : 
+Con nuestro grupo vamos a llevar adelante la idea de una pagina web para la organización de eventos sociales, como son salidas de amigos, eventos sociales, comidas, etc.
+La propuesta inicial se basa en que un usuario pueda crear o colaborar en un evento, pudiendo intervenir en la alta, baja y modificacion de los siguientes aspectos: 
 * Lista de invitados.
 * Tareas a realizar -> Con posibilidad de asignar invitados como responsables de manera directa o aleatoria.
 * Ubicación.
