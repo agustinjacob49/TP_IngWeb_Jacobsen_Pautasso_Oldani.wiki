@@ -32,6 +32,7 @@ La propuesta inicial se basa en que un usuario pueda crear o colaborar en un eve
 ## 2. **Jaguarun**
 
 ### Aspecto positivos 👍🏻
+* Esta interesante la idea de un sitio para runners.
 * Utilizaron Docker. Esta muy bueno que hayan implementado esta tecnologia por las ventajas que nos da a la hora de escalar rapidamente en instancias nuestro sitio.
 * El estilo de la pagina es prolijo.
 * El diseño es responsive.
@@ -42,6 +43,7 @@ La propuesta inicial se basa en que un usuario pueda crear o colaborar en un eve
 * Algunos assets no cargan.
 * No parecen haberse usado PRs, todos los commits estan en el branch master.
 * Hay gran cantidad de files vacios. 
+* Nos pudimos registrar y no se valido que sea un email, nombre de usuario o clave validos. 
 
 ## 3. **Leelo**
 
