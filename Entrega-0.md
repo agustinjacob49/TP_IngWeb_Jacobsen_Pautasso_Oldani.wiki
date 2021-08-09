@@ -43,6 +43,31 @@ La propuesta inicial se basa en que un usuario pueda crear o colaborar en un eve
 * No parecen haberse usado PRs, todos los commits estan en el branch master.
 * Hay gran cantidad de files vacios. 
 
+## 5. **webChat!**
+
+### Aspecto positivos 👍🏻
+* Cumple su función.
+* Buena interfaz gráfica e intuitiva.
+
+### Negativo 👎🏻 
+* Error para crear un usuario. 
+* No pude ingresar a mi perfil.
+* Mala implementación para que la pagina sea responsiva.
+
+## 6. **Vivis en carpa**
+
+### Aspecto positivos 👍🏻
+* Muy buena intefaz gráfica.
+* Buena interfaz gráfica e intuitiva.
+* No hace falta estar loggeado para ingresar y buscar.
+* Lo responsivo esta medianamente bien implementado.
+
+### Negativo 👎🏻 
+* Error para crear un usuario. 
+* No pude ingresar a mi perfil.
+* Podría tener mas funcionalidades, pero debe ser porque no tuve permisos de usuario loggeado.
+
+
 ### Ranking
 
 
