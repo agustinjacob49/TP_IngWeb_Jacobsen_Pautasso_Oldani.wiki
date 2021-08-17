@@ -1,5 +1,8 @@
 ## 1. Justificación del Proyecto
 
+El proyecto surge de la necesidad de organizar eventos que requieren de muchas tareas para su realización, debido a que siempre tiende a ser complicado la división y ejecución de las mismas. Las situaciones contempladas abarcan desde realizar un TP integrador, ir de pesca, vacaciones con amigos, hasta organizar un casamiento. 
+Bajo esa problemática se pensó en una app web que proporcione a un usuario (organizador) la posibilidad de crear un evento, invitar a demás usuarios y poder ir detallando las tareas que se necesitan para ese evento y que cada tarea se distribuya lo más equitativamente posible así nadie queda sin hacer nada, propiciando la colaboración entre los participantes, permitiendo a los mismos ver en que estado se encuentran las tareas en tiempo real. Además si alguna tarea implicó el uso de dinero, con solo poner cuánto gastó el usuario en esa tarea, el sistema tendrá la capacidad de dividir gastos e informar cuanto tiene que pagar cada uno.
+
 ## 2. Análisis competitivo
 Se llevo adelante un analisis de las alternativas que existen o existieron en el mercado y buscan tener una experiencia similar a la propuesta de nuestro proyecto.
 Entre las encontradas, decidimos separar en tres grupos
@@ -65,5 +68,42 @@ Apps que pueden ayudar de manera parcial en la organizacion de un evento :
          * No tiene soporte web
 
 ## 3. Identificación de usuarios:
+
+* Clases de usuario:
+
+   * Usuario organizador/participante: este tipo de usuario podrá adoptar uno o ambos roles a la vez. Si toma el rol de organizador estará habilitado para crear, eliminar y modificar cualquier evento del cual sea organizador, agregando tareas a realizar, personas invitadas y  otros administradores. Si toma el rol de participante, podrá confirmar su asistencia al mismo, seleccionar tareas a realizar disponibles, agregarles información, marcarlas como completadas o sugerir nuevas, invitar gente, entre otras.
+
+   * Moderador: este tipo de usuario se encarga principalmente de administrar la correcta utilización de la plataforma, teniendo como objetivo controlar la índole de los eventos organizados en el sistema. 
+
+* Perfiles de usuario:
+
+Situación ejemplo: organización de una previa
+
+   * Organizador/es de la previa: la persona encargada de la organización podrá acceder al sistema y realizar el alta de su evento. Para la misma agregar una fecha, una ubicación, tareas a realizar, personas a quienes se las asigna, personas invitadas y demás datos que sean necesarios para el correcto desenvolvimiento del evento. 
+Se encuentra motivado por la facilidad que este desarrollo web plantea, ya que ahorra tiempo y agrega transparencia y facilidad de acceso a la información del evento a todos los involucrados en el mismo.
+
+   * Asistente a la previa (invitado con tareas a cargo): la persona la cual haya sido invitada por un administrador obtendrá la información completa del evento y podrá tomar o rechazar tareas que resten realizar, las cuales pueden haber sido asignadas o estar disponibles para su realización. Estas tareas incluyen desde comprar hielo hasta disponer de lugar para realizar el evento. Podrá marcar cuales realizará, cuales ya realizó y agregarles información adicional a las mismas en caso de ser necesario (gastos incurridos, modificaciones a la tarea original, etc). 
+Su motivación consiste en la practicidad que esto sugiere, pudiendo estar al tanto de que tareas debe realizar y en que estado se encuentra o que modificaciones sufrió el evento al cual fue invitado.
+
+   * Asistente a la previa (invitado sin tareas a cargo): este usuario representa aquel que ha sido invitado al evento pero no forma parte de la organización del mismo. Obtendrá por medio de un link de invitación la información necesaria del evento, como lugar, fecha y hora, descripción de la actividad, quienes estarán allí, quienes son sus organizadores, entre otros datos.
+La motivación de este usuario para utilizar el sistema se basa en que encuentra en un mismo lugar toda la información necesaria del evento al que fue invitado a asistir.
+
+
 ## 4. Escenarios de uso:
+
+* Escenario 1: “Pesca”
+
+El próximo fin de semana es largo y un grupo de compañeros de la empresa quieren aprovecharlo para ir a pescar. Para ello requieren conseguir una camioneta, trailer, lancha, comprar asado, bebida, carnada, alquilar casa o reservar lugar en el camping, preparar las cañas, entre otras cosas.
+Esto se resuelve con que el jefe del departamento de sistemas cree un evento “Pesca” y vaya añadiendo todas esas tareas al evento, luego agrega a todos los participantes y cada uno va tomando una tarea o se le asigna de manera aleatoria y las tareas quedan en pendiente hasta que el usuario asignado la resuelve.
+Llegado el día de salida para el río todos los usuarios pueden revisar que todas las tareas se hayan realizado y pueden partir sin olvidarse nada.
+
+* Escenario 2: “Fiesta de bienvenida”
+
+Dentro de poco tiempo viene un amigo del extranjero y quieren realizarle una fiesta de bienvenida. Para la misma se va a necesitar alquilar un salón, comprar comida, bebida, conseguir parlantes, hacer unos carteles de bienvenida, conseguir luces, entre otras cosas.
+Su mejor amigo crea el evento y agrega a los demás amigos que componen el grupo asignandoles tareas a quienes saben que podrán cumplirlas y dejando otras disponibles para los que se acuerdan todo a último momento. Luego hacen llegar el link de invitación a demas gente conocida para hacer efectiva la invitación a la fiesta.
+
+* Escenario 3: “Trabajo Práctico Grupal”
+
+Para una materia de la facultad se requiere realizar un trabajo práctico grupal de no más de 3 integrantes. El trabajo consiste en responder 9 consignas, las cuales no se sabe la dificultad de cada una, por lo tanto se procede a que un integrante, mediante nuestro sitio, cree un evento “TP” y cargue todas los puntos. Luego agrega a los otros 2 integrantes y de forma aleatoria el sistema asigna 3 consignas a cada uno.
+De esta manera cada integrante resuelve los puntos que se le asignó cuando pueda y tenga tiempo sin depender de los demás.
 
