@@ -23,14 +23,14 @@ Apps o webs especificas para la organizacion de eventos :
    * Eventbrite
      * Eventbrite es una solucion para la organizacion de eventos tanto gratis como de pago. Es una plataforma que ofrece todo el soporte necesario para la organización de un evento.
      * Puntos positivos:
-      * Posee soporte para la venta de tickets
-      * Soporte multiplataforma
-      * Equipo de soporte especializado
-      * Gran cantidad de features interesantes para un organizador de eventos
+        * Posee soporte para la venta de tickets
+        * Soporte multiplataforma
+        * Equipo de soporte especializado
+        * Gran cantidad de features interesantes para un organizador de eventos
     * Puntos negativos: 
-      * No es colaborativa. Esta enfocada a que un perfil controle por completo la organizacion de un evento en la plataforma
-      * Esta orientada mas al uso corporativo o de una ONG que al uso ocasional y social.
-      * Es de pago.
+        * No es colaborativa. Esta enfocada a que un perfil controle por completo la organizacion de un evento en la plataforma
+        * Esta orientada mas al uso corporativo o de una ONG que al uso ocasional y social.
+        * Es de pago.
 
 Apps que pueden cumplir con el proposito de organizar un evento pero que no estan pensadas para ello  : 
 * Trello
