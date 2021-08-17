@@ -27,7 +27,7 @@ Apps o webs especificas para la organizacion de eventos :
         * Soporte multiplataforma
         * Equipo de soporte especializado
         * Gran cantidad de features interesantes para un organizador de eventos
-    * Puntos negativos: 
+     * Puntos negativos: 
         * No es colaborativa. Esta enfocada a que un perfil controle por completo la organizacion de un evento en la plataforma
         * Esta orientada mas al uso corporativo o de una ONG que al uso ocasional y social.
         * Es de pago.
