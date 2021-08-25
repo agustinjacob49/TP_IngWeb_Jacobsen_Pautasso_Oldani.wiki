@@ -93,13 +93,13 @@ La motivación de este usuario para utilizar el sistema se basa en que encuentra
 
 * Escenario 1:
 
-Un usuario registrado crea un evento “Pesca” y vaya añadiendo tareas al evento, luego agrega a todos los participantes y cada uno va tomando una tarea o se le asigna de manera aleatoria y las tareas quedan en pendiente hasta que el usuario asignado la resuelve.
+Un usuario registrado crea un evento “Pesca” y comienza a añadir tareas al evento. Luego agrega a todos los participantes, los cuales van tomando tareas o se les asignan de manera aleatoria. Las tareas quedan en pendiente hasta que el usuario asignado las resuelve.
 
 * Escenario 2:
 
-Una persona al crear un evento envía las solicitudes a los ingresantes. Una persona x al recibir esa solicitud puede rechazarla o aceptarla. En caso de que se rechace el invitado no aparece en la lista de integrantes y ya; por otro lado si el invitado acepta la solicitud va a aparecer en la lista de integrantes del evento y por lo tanto va a poder participar de las tareas pendientes.
+Al crear un evento, una persona envía solicitudes para unirse a los posibles ingresantes. Estos últimos, al recibir esa solicitud, pueden rechazarla o aceptarla. Por un lado, en caso de que se rechace la invitación, el invitado no aparece en la lista de integrantes, mientras que por otro lado, si el invitado acepta la solicitud va a aparecer en la lista de integrantes del evento y, por lo tanto, va a poder participar de las tareas pendientes.
 
 * Escenario 3:
 
-Siendo un usuario registrado en la plataforma, puedo unirme a un evento sin que el creador me envíe directamente a mi el link, sino que puedo utilizar un link publico que vi compartido en redes u otras plataformas.
+Siendo un usuario registrado en la plataforma, éste puede ver los eventos o utilizar un link publico que vió compartido en redes u otras plataformas y unirse a uno sin que el creador le envíe directamente el link.
 
