@@ -101,5 +101,5 @@ Al crear un evento, una persona envía solicitudes para unirse a los posibles in
 
 * Escenario 3:
 
-Siendo un usuario registrado en la plataforma, éste puede ver los eventos o utilizar un link publico que vió compartido en redes u otras plataformas y unirse a uno sin que el creador le envíe directamente el link.
+Siendo un usuario registrado en la plataforma, éste puede ver los eventos o utilizar un link publico que vió compartido en redes u otras plataformas y unirse a uno sin que el creador le envíe directamente la invitación.
 
