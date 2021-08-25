@@ -91,19 +91,15 @@ La motivación de este usuario para utilizar el sistema se basa en que encuentra
 
 ## 4. Escenarios de uso:
 
-* Escenario 1: “Pesca”
+* Escenario 1:
 
-El próximo fin de semana es largo y un grupo de compañeros de la empresa quieren aprovecharlo para ir a pescar. Para ello requieren conseguir una camioneta, trailer, lancha, comprar asado, bebida, carnada, alquilar casa o reservar lugar en el camping, preparar las cañas, entre otras cosas.
-Esto se resuelve con que el jefe del departamento de sistemas cree un evento “Pesca” y vaya añadiendo todas esas tareas al evento, luego agrega a todos los participantes y cada uno va tomando una tarea o se le asigna de manera aleatoria y las tareas quedan en pendiente hasta que el usuario asignado la resuelve.
-Llegado el día de salida para el río todos los usuarios pueden revisar que todas las tareas se hayan realizado y pueden partir sin olvidarse nada.
+Un usuario registrado crea un evento “Pesca” y vaya añadiendo tareas al evento, luego agrega a todos los participantes y cada uno va tomando una tarea o se le asigna de manera aleatoria y las tareas quedan en pendiente hasta que el usuario asignado la resuelve.
 
-* Escenario 2: “Fiesta de bienvenida”
+* Escenario 2:
 
-Dentro de poco tiempo viene un amigo del extranjero y quieren realizarle una fiesta de bienvenida. Para la misma se va a necesitar alquilar un salón, comprar comida, bebida, conseguir parlantes, hacer unos carteles de bienvenida, conseguir luces, entre otras cosas.
-Su mejor amigo crea el evento y agrega a los demás amigos que componen el grupo asignandoles tareas a quienes saben que podrán cumplirlas y dejando otras disponibles para los que se acuerdan todo a último momento. Luego hacen llegar el link de invitación a demas gente conocida para hacer efectiva la invitación a la fiesta.
+Una persona al crear un evento envía las solicitudes a los ingresantes. Una persona x al recibir esa solicitud puede rechazarla o aceptarla. En caso de que se rechace el invitado no aparece en la lista de integrantes y ya; por otro lado si el invitado acepta la solicitud va a aparecer en la lista de integrantes del evento y por lo tanto va a poder participar de las tareas pendientes.
 
-* Escenario 3: “Trabajo Práctico Grupal”
+* Escenario 3:
 
-Para una materia de la facultad se requiere realizar un trabajo práctico grupal de no más de 3 integrantes. El trabajo consiste en responder 9 consignas, las cuales no se sabe la dificultad de cada una, por lo tanto se procede a que un integrante, mediante nuestro sitio, cree un evento “TP” y cargue todas los puntos. Luego agrega a los otros 2 integrantes y de forma aleatoria el sistema asigna 3 consignas a cada uno.
-De esta manera cada integrante resuelve los puntos que se le asignó cuando pueda y tenga tiempo sin depender de los demás.
+Siendo un usuario registrado en la plataforma, puedo unirme a un evento sin que el creador me envíe directamente a mi el link, sino que puedo utilizar un link publico que vi compartido en redes u otras plataformas.
 
