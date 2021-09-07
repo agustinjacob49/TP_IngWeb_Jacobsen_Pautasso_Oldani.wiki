@@ -41,7 +41,15 @@ Apps que pueden cumplir con el proposito de organizar un evento pero que no esta
      * Multiproposito. Se puede adaptar a muchos proyectos
    * Puntos negativos:
      * Las features mas interesantes son de pago.
-     * Esta pensada para la gestion de proyectos mas productivos por lo que carece de features importantes para organizacion de eventos.
+     * Esta pensada para la gestión de proyectos mas productivos por lo que carece de features importantes para organización de eventos.
+
+* Apps de mensajería instantánea o correo electrónico (Whatsapp, Facebook, Messenger, Gmail, etc):
+   * Es una solución adoptada por su cotidianeidad, su alta de utilización y el amplio alcance que tienen estas herramientas.
+   * Puntos positivos:
+     * Conocimiento de la plataforma por parte del usuario.
+     * Fácil acceso.
+   * Puntos negativos:
+     * Problemas de desorganización derivada de su naturaleza tipo "chat".
 
 Apps que pueden ayudar de manera parcial en la organizacion de un evento : 
    * Attendium      
@@ -66,6 +74,16 @@ Apps que pueden ayudar de manera parcial en la organizacion de un evento :
       * Puntos negativos :
          * App de un solo proposito. Solo sirve para dividir y trackear gastos.
          * No tiene soporte web
+
+Alteranativa offline: 
+   * Charla entre participantes y/o organización tipo "boca en boca".      
+      * Puntos positivos :
+         * Simpleza.
+         * Practicidad para eventos inmediatos o que requieren poca organización.
+      * Puntos negativos :
+         * Comunicaciones del tipo "teléfono descompuesto".
+         * Desconocimiento de la división de tareas entre participantes.
+         * Imposibilidad de organización de eventos masivos.
 
 ## 3. Identificación de usuarios:
 
