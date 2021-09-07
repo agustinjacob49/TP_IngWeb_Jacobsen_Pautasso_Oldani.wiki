@@ -5,7 +5,7 @@ Diagrama de flujo de estados para un usuario
 
 
 Diagrama de flujo de registracion y validacion de cuenta.
-![Diagrama de flujo de registracion y validacion de usuario.](https://raw.githubusercontent.com/agustinjacob49/TP_IngWeb_Jacobsen_Pautasso_Oldani/main/Diagrama%20de%20registracion.jpeg)
+![Diagrama de flujo de registracion y validacion de usuario.](https://raw.githubusercontent.com/agustinjacob49/TP_IngWeb_Jacobsen_Pautasso_Oldani/main/diagrama2.jpeg)
 
 Enlace a la pagina en heroku
 https://organizat.herokuapp.com/
