@@ -93,9 +93,7 @@ Alteranativa offline:
 
    * Moderador: este tipo de usuario se encarga principalmente de administrar la correcta utilización de la plataforma, teniendo como objetivo controlar la índole de los eventos organizados en el sistema. 
 
-* Perfiles de usuario:
-
-Situación ejemplo: organización de una previa
+* Perfiles de usuario: (situación ejemplo: organización de una previa)
 
    * Organizador/es de la previa: la persona encargada de la organización podrá acceder al sistema y realizar el alta de su evento. Para la misma agregar una fecha, una ubicación, tareas a realizar, personas a quienes se las asigna, personas invitadas y demás datos que sean necesarios para el correcto desenvolvimiento del evento. 
 Se encuentra motivado por la facilidad que este desarrollo web plantea, ya que ahorra tiempo y agrega transparencia y facilidad de acceso a la información del evento a todos los involucrados en el mismo.
@@ -111,13 +109,13 @@ La motivación de este usuario para utilizar el sistema se basa en que encuentra
 
 * Escenario 1:
 
-Un usuario registrado crea un evento “Pesca” y comienza a añadir tareas al evento. Luego agrega a todos los participantes, los cuales van tomando tareas o se les asignan de manera aleatoria. Las tareas quedan en pendiente hasta que el usuario asignado las resuelve.
+Un usuario necesita organizar un viaje de pesca. Para facilitar la división de tareas, habiendo ingresado al sistema, hace click en el botón "Crear evento" y crea un evento "Pesca", al cual le añade ciertos datos necesarios y comienza a añadir tareas al evento. Luego agrega a todos los participantes, los cuales van tomando tareas o se les asignan de manera aleatoria. Las tareas quedan en pendiente hasta que el usuario asignado las resuelve.
 
 * Escenario 2:
 
-Al crear un evento, una persona envía solicitudes para unirse a los posibles ingresantes. Estos últimos, al recibir esa solicitud, pueden rechazarla o aceptarla. Por un lado, en caso de que se rechace la invitación, el invitado no aparece en la lista de integrantes, mientras que por otro lado, si el invitado acepta la solicitud va a aparecer en la lista de integrantes del evento y, por lo tanto, va a poder participar de las tareas pendientes.
+Un usuario necesita crear un evento de una colecta solidaria entre amigos. Para esto se registra en el sistema, crea el evento haciendo click en "Crear evento", completa los datos del mismo y envía solicitudes para unirse a los posibles ingresantes. Estos últimos, al recibir esa solicitud, pueden rechazarla o aceptarla. Por un lado, en caso de que se rechace la invitación, el invitado no aparece en la lista de integrantes, mientras que por el otro, si el invitado acepta la solicitud, va a aparecer en la lista de integrantes del evento y, por lo tanto, va a poder participar de las tareas pendientes.
 
 * Escenario 3:
 
-Siendo un usuario registrado en la plataforma, éste puede ver los eventos o utilizar un link publico que vió compartido en redes u otras plataformas y unirse a uno sin que el creador le envíe directamente la invitación.
+Siendo un usuario registrado en la plataforma, éste puede ver los eventos disponibles o utilizar un link publico que vió compartido en redes u otras plataformas, para así unirse al mismo sin que el creador le envíe directamente la invitación. Esto lo hace logueandose/registrándose en el sistema y haciendo click en "Ingresar link" y luego "Ir al evento!" para unirse de tres formas posibles: directamente en caso de que sea un evento publico, unirse con una clave de un solo uso o enviar la solicitud en caso de necesitar aceptación del creador del evento.
 
