@@ -99,7 +99,7 @@ Alteranativa offline:
 
    * Marta, 65 años, presidente del centro de jubilados de la ciudad de Rafaela. Quiere organizar un evento abierto para todos los jubilados de la zona. Necesita poder explicitar que es necesario llevar, asi como tambien lugar, fecha y hora del acontecimiento. Tiene problemas de vista por lo que prefiere navegar en plataformas web simples, con funcionalidades intuitivas e interfaz con colores llamativos e indicativos que guien al usuario.
 
-   * Jorge, 45 años, pescador aficionado. Se encuentra interesado en asistir a algún evento de pesca por la zona para estrenar la caña que se ganó en un sorteo la semana pasada. Para eso necesita poder buscar en alguna página eventos organizados por algún tercero. Dispone de vehículo por lo que está abierto a participar de la organización del mismo si existiera alguna tarea que pueda realizar. Tiene pocos conocimientos de informática por lo que quiere navegar por una página simple y que la opción de búsqueda sea fácil de utilizar.
+   * Jorge, 45 años, pescador aficionado. Se encuentra interesado en asistir a algún evento de pesca por la zona para estrenar la caña que se ganó en un sorteo la semana pasada. Para eso necesita poder buscar en alguna página eventos organizados por algún tercero. Dispone de vehículo por lo que está abierto a participar de la organización del mismo si existiera alguna tarea que pueda realizar. Tiene pocos conocimientos de informática por lo que quiere navegar por una página simple cuya opción de búsqueda sea fácil de utilizar.
 
 ## 4. Escenarios de uso:
 
