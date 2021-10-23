@@ -93,17 +93,13 @@ Alteranativa offline:
 
    * Moderador: este tipo de usuario se encarga principalmente de administrar la correcta utilización de la plataforma, teniendo como objetivo controlar la índole de los eventos organizados en el sistema. 
 
-* Perfiles de usuario: (situación ejemplo: organización de una previa)
+* Perfiles de usuario:
 
-   * Organizador/es de la previa: la persona encargada de la organización podrá acceder al sistema y realizar el alta de su evento. Para la misma agregar una fecha, una ubicación, tareas a realizar, personas a quienes se las asigna, personas invitadas y demás datos que sean necesarios para el correcto desenvolvimiento del evento. 
-Se encuentra motivado por la facilidad que este desarrollo web plantea, ya que ahorra tiempo y agrega transparencia y facilidad de acceso a la información del evento a todos los involucrados en el mismo.
+   * Matias, 18 años, estudiante secundario. Está interesado en organizar su viaje de egresados luego de un año de pandemia. Le interesa poder dividir tareas entre sus compañeros de curso. Necesita que las tareas puedan asignarse de forma privada en un evento cerrado y que cada uno de los responsables de las mismas puedan cargar cuanto dinero gastaron al realizar cada una de ellas, para luego poder hacer un recuento final y división de gastos. Le gustan las páginas web modernas y llamativas.
 
-   * Asistente a la previa (invitado con tareas a cargo): la persona la cual haya sido invitada por un administrador obtendrá la información completa del evento y podrá tomar o rechazar tareas que resten realizar, las cuales pueden haber sido asignadas o estar disponibles para su realización. Estas tareas incluyen desde comprar hielo hasta disponer de lugar para realizar el evento. Podrá marcar cuales realizará, cuales ya realizó y agregarles información adicional a las mismas en caso de ser necesario (gastos incurridos, modificaciones a la tarea original, etc). 
-Su motivación consiste en la practicidad que esto sugiere, pudiendo estar al tanto de que tareas debe realizar y en que estado se encuentra o que modificaciones sufrió el evento al cual fue invitado.
+   * Marta, 65 años, presidente del centro de jubilados de la ciudad de Rafaela. Quiere organizar un evento abierto para todos los jubilados de la zona. Necesita poder explicitar que es necesario llevar, asi como tambien lugar, fecha y hora del acontecimiento. Tiene problemas de vista por lo que prefiere navegar en plataformas web simples, con funcionalidades intuitivas e interfaz con colores llamativos e indicativos que guien al usuario.
 
-   * Asistente a la previa (invitado sin tareas a cargo): este usuario representa aquel que ha sido invitado al evento pero no forma parte de la organización del mismo. Obtendrá por medio de un link de invitación la información necesaria del evento, como lugar, fecha y hora, descripción de la actividad, quienes estarán allí, quienes son sus organizadores, entre otros datos.
-La motivación de este usuario para utilizar el sistema se basa en que encuentra en un mismo lugar toda la información necesaria del evento al que fue invitado a asistir.
-
+   * Jorge, 45 años, pescador aficionado. Se encuentra interesado en asistir a algún evento de pesca por la zona para estrenar la caña que se ganó en un sorteo la semana pasada. Para eso necesita poder buscar en alguna página eventos organizados por algún tercero. Dispone de vehículo por lo que está abierto a participar de la organización del mismo si existiera alguna tarea que pueda realizar. Tiene pocos conocimientos de informática por lo que quiere navegar por una página simple y que la opción de búsqueda sea fácil de utilizar.
 
 ## 4. Escenarios de uso:
 
