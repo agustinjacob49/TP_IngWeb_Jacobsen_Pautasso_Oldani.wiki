@@ -8,4 +8,5 @@
 
 ## Flujo de estados del contenido principal del sitio (eventos)
 
-![Flujo de estados de eventos](https://github.com/agustinjacob49/TP_IngWeb_Jacobsen_Pautasso_Oldani/blob/main/diagrama%20de%20estados%20eventos%20actualizado.jpeg)
+![Flujo de estados de eventos]
+(https://raw.githubusercontent.com/agustinjacob49/TP_IngWeb_Jacobsen_Pautasso_Oldani/main/flujo%20de%20estados%20finales.jpg)
